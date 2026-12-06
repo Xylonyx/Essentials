@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: Final_Project.ma
-//Last modified: Sat, Dec 05, 2026 10:13:09 PM
+//Last modified: Sat, Dec 05, 2026 10:16:51 PM
 //Codeset: 1252
 file -rdi 1 -ns "TreeTime" -rfn "TreeTimeRN" -op "v=0;" -typ "mayaAscii" "C:/Users/kaden/GitHub/Essentials/DAGV1100and1200/Maya//scenes/TreeTime.ma";
 file -rdi 1 -ns "Statue" -rfn "StatueRN" -op "v=0;" -typ "mayaAscii" "C:/Users/kaden/GitHub/Essentials/DAGV1100and1200/Maya//scenes/Statue.ma";
@@ -23,7 +23,7 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202607171511-52c21617ee";
 fileInfo "osv" "Windows 11 Pro v2009 (Build: 26200)";
-fileInfo "UUID" "39CBB765-4F54-0946-D285-FAA2D1A24861";
+fileInfo "UUID" "D3CEC5D0-4DA1-7005-DCAA-B4AF401B6CB4";
 fileInfo "license" "education";
 createNode transform -s -n "persp";
 	rename -uid "5CF55259-4A16-0EEC-7272-8B9B6BA08203";
@@ -5286,13 +5286,13 @@ createNode areaLight -n "areaLightShape1" -p "areaLight1";
 	setAttr ".ai_exposure" 4.8051948547363281;
 createNode transform -n "chest:persp";
 	rename -uid "9657DEBF-4B6A-22C0-4AA3-B5B21EA6DAD8";
-	setAttr ".t" -type "double3" 3.1804732214557667 10.467710417622428 -14.49486451506708 ;
+	setAttr ".t" -type "double3" 1.8224067074216646 10.494854806755516 -14.347343415521228 ;
 	setAttr ".r" -type "double3" -361.14181436209617 3156.1995014360514 0.0034808987512998783 ;
 createNode camera -n "chest:perspShape" -p "chest:persp";
 	rename -uid "EDEF4823-4D75-B694-8E9D-72BF5E02B9FE";
 	setAttr -k off ".v";
 	setAttr ".fl" 73.647433621389808;
-	setAttr ".coi" 4.3916587900744863;
+	setAttr ".coi" 5.7579837694309211;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -26295,7 +26295,7 @@ createNode mesh -n "SlimeShape" -p "Slime";
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 	setAttr ".dr" 1;
 createNode fosterParent -n "chestRNfosterParent1";
-	rename -uid "4C4B9488-4F34-4ADE-3317-479E582DE9E2";
+	rename -uid "44E1B429-47C3-B990-90A1-8B80B3A3CD49";
 createNode transform -n "pCylinder3" -p "chestRNfosterParent1";
 	rename -uid "030148C1-48CF-8F0D-F347-07BC0DC11F40";
 	setAttr ".t" -type "double3" -0.46105650995901742 0.55406809944809865 -0.87232174943955076 ;
